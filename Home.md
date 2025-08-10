@@ -25,10 +25,14 @@
 ##### **2. 用户配置管理**
 | 参数 | 默认值 | 说明 |
 |------|--------|------|
+| `id` | auto | 记录id｜
+| `createDateTime` | now | 记录创建时间｜
 | `dailyMaxSessions` | 2 | 每日最大观看次数 |
 | `sessionDurationMinutes` | 30 | 单次观看时长（分钟） |
 | `remainingSessions` | 2 | 当日剩余次数（动态更新） |
-| `remainingTimeMs` | 30 * 60 * 1000 | 剩余时间（毫秒） |
+| `remainingTimeMinutes` | 30 * 60 * 1000 | 剩余时间（毫秒） |
+|`lastSessionEndAt`|now|最后更新时间戳|
+|`cooldownBetweenSessionsMinutes`|3*60| 两次观看时间间隔（分钟）|
 
 ##### **3. 锁屏与悬浮窗**
 | 功能点 | 描述 |
