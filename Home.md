@@ -30,7 +30,7 @@
 | `dailyMaxSessions` | 2 | 每日最大观看次数 |
 | `sessionDurationMinutes` | 30 | 单次观看时长（分钟） |
 | `remainingSessions` | 2 | 当日剩余次数（动态更新） |
-| `remainingTimeMinutes` | 30 * 60 * 1000 | 剩余时间（毫秒） |
+| `remainingTimeMinutes` | 30  | 剩余时间（分钟） |
 |`lastSessionEndAt`|now|最后更新时间戳|
 |`cooldownBetweenSessionsMinutes`|3*60| 两次观看时间间隔（分钟）|
 
