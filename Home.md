@@ -51,6 +51,7 @@
 
 #### **三、技术实现方案**
 ##### **1. 数据结构设计（Kotlin）**
+[Configuration.kt](https://raw.githubusercontent.com/mushroom-cn/TimeManager/refs/heads/master/app/src/main/java/io/github/mushroom_cn/timemanager/data/local/entities/Configuration.kt)
 ```kotlin
 // 用户配置数据类
 data class UserConfig(
